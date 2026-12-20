@@ -1,0 +1,99 @@
+/* Self-hosted fonts (SIL Open Font Licence). Indian-script files hold only the letters used on this site. */
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/assets/fonts/fraunces-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/assets/fonts/inter-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Tiro Devanagari Hindi';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/tiro-devanagari.woff2') format('woff2');
+  unicode-range: U+902, U+905, U+908, U+915, U+926, U+928, U+92e-930, U+932, U+935-936, U+938-939, U+93e-941, U+94d;
+}
+@font-face {
+  font-family: 'Noto Serif Oriya';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-oriya.woff2') format('woff2');
+  unicode-range: U+b01, U+b05-b07, U+b13, U+b15, U+b21, U+b28, U+b2e, U+b30, U+b33, U+b36, U+b38, U+b3c, U+b3e-b3f, U+b41, U+b4d, U+b5f, U+b71;
+}
+@font-face {
+  font-family: 'Noto Serif Bengali';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-bengali.woff2') format('woff2');
+  unicode-range: U+982, U+985, U+987, U+995, U+9a8, U+9ac, U+9ae-9b0, U+9b2, U+9b8, U+9bc, U+9be, U+9c0-9c1, U+9cd, U+9f0;
+}
+@font-face {
+  font-family: 'Noto Serif Tamil';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-tamil.woff2') format('woff2');
+  unicode-range: U+b85, U+b95, U+ba4, U+ba8-ba9, U+bae-bb0, U+bb2, U+bb4-bb5, U+bb8, U+bbe-bbf, U+bc1, U+bc8, U+bcd;
+}
+@font-face {
+  font-family: 'Noto Serif Telugu';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-telugu.woff2') format('woff2');
+  unicode-range: U+c05, U+c15, U+c17, U+c24, U+c28, U+c2e-c30, U+c32, U+c35, U+c38, U+c3e, U+c41, U+c46, U+c48, U+c4d, U+c56;
+}
+@font-face {
+  font-family: 'Noto Serif Kannada';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-kannada.woff2') format('woff2');
+  unicode-range: U+c85, U+c95, U+ca1, U+ca8, U+cae-cb0, U+cb2, U+cb5, U+cb8, U+cbe, U+cc1, U+cc6, U+cc8, U+ccd, U+cd6;
+}
+@font-face {
+  font-family: 'Noto Serif Malayalam';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-malayalam.woff2') format('woff2');
+  unicode-range: U+d02, U+d05, U+d15, U+d28, U+d2e-d2f, U+d32-d33, U+d35, U+d38, U+d3e, U+d41, U+d48, U+d4d, U+d7b-d7c;
+}
+@font-face {
+  font-family: 'Noto Serif Gujarati';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-gujarati.woff2') format('woff2');
+  unicode-range: U+a85, U+a95, U+a97, U+a9c, U+aa4, U+aa8, U+aae-ab0, U+ab2, U+ab5, U+ab8, U+abe, U+ac0-ac1, U+ac8, U+acd;
+}
+@font-face {
+  font-family: 'Noto Serif Gurmukhi';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/noto-serif-gurmukhi.woff2') format('woff2');
+  unicode-range: U+a05, U+a15, U+a1c, U+a28, U+a2a, U+a2c, U+a2e-a30, U+a32, U+a35, U+a38, U+a3e, U+a40-a41, U+a48, U+a70;
+}
