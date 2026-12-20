@@ -1,0 +1,25 @@
+# Malaya Kumar Swain
+
+> Senior AI Leader in Bengaluru, India, with 21+ years in data, cloud and AI products. Senior Technical Manager — AI at Jio Platforms, leading JioBharatIQ: a voice-first, agentic AI assistant built for 400M+ people in 12+ Indian languages. Builds open-source tools for trustworthy AI in Indian languages.
+
+Name in Indian scripts: मलय कुमार स्वाईं (Hindi), ମଳୟ କୁମାର ସ୍ୱାଇଁ (Odia), মলয় কুমার স্বাইন (Bengali), மலய குமார் ஸ்வைன் (Tamil), మలయ కుమార్ స్వైన్ (Telugu), ಮಲಯ ಕುಮಾರ್ ಸ್ವೈನ್ (Kannada), മലയ കുമാർ സ്വൈൻ (Malayalam), મલય કુમાર સ્વૈન (Gujarati), ਮਲਯ ਕੁਮਾਰ ਸਵੈਨ (Punjabi).
+
+## Profile
+
+- [Full profile in Markdown](https://malayakumarswain.com/profile.md): career, selected work, results, skills and credentials in plain text
+- [Portfolio home page](https://malayakumarswain.com/)
+- [Résumé (PDF)](https://malayakumarswain.com/assets/Malaya_Kumar_Swain_Resume.pdf)
+- [One-page profile (PDF)](https://malayakumarswain.com/assets/Malaya_Kumar_Swain_Profile.pdf)
+
+## Open source
+
+- [Kavach-Eval](https://github.com/Malaya-kumar-swain/kavach-eval): red-team AI assistants in Hindi, Hinglish, Odia and Tamil (PyPI: kavach-eval)
+- [Vismriti](https://github.com/Malaya-kumar-swain/vismriti): DPDP-ready consent and right-to-erasure for RAG and AI agents (PyPI: vismriti)
+- [Agent-Pariksha](https://github.com/Malaya-kumar-swain/agent-pariksha): fault injection and safety checks for AI agents (PyPI: agent-pariksha)
+- [Nakli-Data](https://github.com/Malaya-kumar-swain/nakli-data): safe fake Indian personal data for testing PII detectors (PyPI: nakli-data)
+- [AI-Kavach-Pack](https://github.com/Malaya-kumar-swain/ai-kavach-pack): an AI governance pack generated from one system description (PyPI: ai-kavach-pack)
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/malayakumarswain)
+- [GitHub](https://github.com/Malaya-kumar-swain)
