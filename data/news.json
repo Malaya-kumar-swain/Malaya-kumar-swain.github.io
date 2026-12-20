@@ -1,0 +1,83 @@
+{
+ "updated": "2026-12-20T04:11:51Z",
+ "items": [
+  {
+   "source": "My work",
+   "title": "Vismriti 0.1.1 on PyPI: DPDP-ready consent and right-to-erasure for RAG and AI agents",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "OpenAI",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "kind": "lab",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "My work",
+   "title": "Kavach-Eval on PyPI: red-team AI assistants in Hindi, Hinglish, Odia and Tamil",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "kind": "lab",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "Paper of the day",
+   "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+   "kind": "paper",
+   "date": "2026-12-20"
+  },
+  {
+   "source": "My work",
+   "title": "Reported the Indian-script digit gap to the Presidio privacy library (issue #2481)",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Google Research",
+   "title": "Mathematical proof discovery with Gemini",
+   "kind": "lab",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "My work",
+   "title": "Proposed Indian-language probes for NVIDIA garak (issue #2456)",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Google Research",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "kind": "lab",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "My work",
+   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "kind": "lab",
+   "date": "2026-12-18"
+  },
+  {
+   "source": "My writing",
+   "title": "One Hindi sentence broke an AI assistant's only rule",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "kind": "lab",
+   "date": "2026-12-18"
+  }
+ ]
+}
