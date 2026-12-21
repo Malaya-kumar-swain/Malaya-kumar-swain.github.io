@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:51:26Z",
+ "updated": "2026-12-21T15:42:38Z",
  "items": [
   {
    "source": "My work",
@@ -9,9 +9,9 @@
   },
   {
    "source": "OpenAI",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "title": "Introducing OpenAI Voyager",
    "kind": "lab",
-   "date": "2026-12-18"
+   "date": "2026-12-21"
   },
   {
    "source": "My work",
@@ -21,13 +21,13 @@
   },
   {
    "source": "OpenAI",
-   "title": "How we built Intelligent UI in ChatGPT",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "kind": "lab",
-   "date": "2026-12-18"
+   "date": "2026-12-21"
   },
   {
    "source": "Paper of the day",
-   "title": "Demystifying Thinking With Images",
+   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
    "kind": "paper",
    "date": "2026-12-21"
   },
