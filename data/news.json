@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-22T00:46:19Z",
+ "updated": "2026-12-22T14:17:42Z",
  "items": [
   {
    "source": "My work",
    "title": "Vismriti 0.1.1 on PyPI: DPDP-ready consent and right-to-erasure for RAG and AI agents",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "kind": "lab",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "My work",
+   "title": "Kavach-Eval on PyPI: red-team AI assistants in Hindi, Hinglish, Odia and Tamil",
    "kind": "own",
    "date": ""
   },
@@ -14,20 +26,8 @@
    "date": "2026-12-21"
   },
   {
-   "source": "My work",
-   "title": "Kavach-Eval on PyPI: red-team AI assistants in Hindi, Hinglish, Odia and Tamil",
-   "kind": "own",
-   "date": ""
-  },
-  {
-   "source": "OpenAI",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "kind": "lab",
-   "date": "2026-12-21"
-  },
-  {
    "source": "Paper of the day",
-   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
    "kind": "paper",
    "date": "2026-12-22"
   },
@@ -38,8 +38,8 @@
    "date": ""
   },
   {
-   "source": "Hugging Face",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "source": "OpenAI",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
    "kind": "lab",
    "date": "2026-12-21"
   },
@@ -51,7 +51,7 @@
   },
   {
    "source": "Hugging Face",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "kind": "lab",
    "date": "2026-12-21"
   },
@@ -62,10 +62,10 @@
    "date": ""
   },
   {
-   "source": "Google Research",
-   "title": "Mathematical proof discovery with Gemini",
+   "source": "Hugging Face",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "kind": "lab",
-   "date": "2026-12-18"
+   "date": "2026-12-21"
   },
   {
    "source": "My writing",
@@ -75,7 +75,7 @@
   },
   {
    "source": "Google Research",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "title": "Mathematical proof discovery with Gemini",
    "kind": "lab",
    "date": "2026-12-18"
   }
