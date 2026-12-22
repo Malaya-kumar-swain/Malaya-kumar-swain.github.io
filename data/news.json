@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:42:38Z",
+ "updated": "2026-12-22T00:46:19Z",
  "items": [
   {
    "source": "My work",
@@ -27,13 +27,37 @@
   },
   {
    "source": "Paper of the day",
-   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
    "kind": "paper",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   {
    "source": "My work",
    "title": "Reported the Indian-script digit gap to the Presidio privacy library (issue #2481)",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "kind": "lab",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "My work",
+   "title": "Proposed Indian-language probes for NVIDIA garak (issue #2456)",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Hugging Face",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "kind": "lab",
+   "date": "2026-12-21"
+  },
+  {
+   "source": "My work",
+   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
    "kind": "own",
    "date": ""
   },
@@ -44,38 +68,14 @@
    "date": "2026-12-18"
   },
   {
-   "source": "My work",
-   "title": "Proposed Indian-language probes for NVIDIA garak (issue #2456)",
-   "kind": "own",
-   "date": ""
-  },
-  {
-   "source": "Google Research",
-   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-   "kind": "lab",
-   "date": "2026-12-18"
-  },
-  {
-   "source": "My work",
-   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
-   "kind": "own",
-   "date": ""
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "kind": "lab",
-   "date": "2026-12-18"
-  },
-  {
    "source": "My writing",
    "title": "One Hindi sentence broke an AI assistant's only rule",
    "kind": "own",
    "date": ""
   },
   {
-   "source": "Hugging Face",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "source": "Google Research",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
    "kind": "lab",
    "date": "2026-12-18"
   }
