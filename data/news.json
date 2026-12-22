@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:17:42Z",
+ "updated": "2026-12-22T23:16:00Z",
  "items": [
   {
    "source": "My work",
@@ -8,8 +8,8 @@
    "date": ""
   },
   {
-   "source": "Google DeepMind",
-   "title": "Bringing real-time security oversight to AI agents",
+   "source": "OpenAI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "kind": "lab",
    "date": "2026-12-22"
   },
@@ -21,13 +21,13 @@
   },
   {
    "source": "OpenAI",
-   "title": "Introducing OpenAI Voyager",
+   "title": "An update on OpenAI’s approach to safety cases",
    "kind": "lab",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   {
    "source": "Paper of the day",
-   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+   "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing",
    "kind": "paper",
    "date": "2026-12-22"
   },
@@ -38,14 +38,26 @@
    "date": ""
   },
   {
-   "source": "OpenAI",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
    "kind": "lab",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   },
   {
    "source": "My work",
    "title": "Proposed Indian-language probes for NVIDIA garak (issue #2456)",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Google Research",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "kind": "lab",
+   "date": "2026-12-22"
+  },
+  {
+   "source": "My work",
+   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
    "kind": "own",
    "date": ""
   },
@@ -56,8 +68,8 @@
    "date": "2026-12-21"
   },
   {
-   "source": "My work",
-   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
+   "source": "My writing",
+   "title": "One Hindi sentence broke an AI assistant's only rule",
    "kind": "own",
    "date": ""
   },
@@ -66,18 +78,6 @@
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "kind": "lab",
    "date": "2026-12-21"
-  },
-  {
-   "source": "My writing",
-   "title": "One Hindi sentence broke an AI assistant's only rule",
-   "kind": "own",
-   "date": ""
-  },
-  {
-   "source": "Google Research",
-   "title": "Mathematical proof discovery with Gemini",
-   "kind": "lab",
-   "date": "2026-12-18"
   }
  ]
 }
