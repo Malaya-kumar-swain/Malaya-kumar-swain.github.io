@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:13:17Z",
+ "updated": "2026-12-23T14:00:34Z",
  "items": [
   {
    "source": "My work",
@@ -27,7 +27,7 @@
   },
   {
    "source": "Paper of the day",
-   "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+   "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
    "kind": "paper",
    "date": "2026-12-23"
   },
