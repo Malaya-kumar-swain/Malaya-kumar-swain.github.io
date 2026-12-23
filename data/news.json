@@ -1,9 +1,39 @@
 {
- "updated": "2026-12-23T14:00:34Z",
+ "updated": "2026-12-23T23:11:56Z",
  "items": [
   {
    "source": "My work",
    "title": "Vismriti 0.1.1 on PyPI: DPDP-ready consent and right-to-erasure for RAG and AI agents",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "OpenAI",
+   "title": "Animating worlds",
+   "kind": "lab",
+   "date": "2026-12-23"
+  },
+  {
+   "source": "My work",
+   "title": "Kavach-Eval on PyPI: red-team AI assistants in Hindi, Hinglish, Odia and Tamil",
+   "kind": "own",
+   "date": ""
+  },
+  {
+   "source": "Google Research",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "kind": "lab",
+   "date": "2026-12-23"
+  },
+  {
+   "source": "Paper of the day",
+   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "kind": "paper",
+   "date": "2026-12-23"
+  },
+  {
+   "source": "My work",
+   "title": "Reported the Indian-script digit gap to the Presidio privacy library (issue #2481)",
    "kind": "own",
    "date": ""
   },
@@ -15,25 +45,7 @@
   },
   {
    "source": "My work",
-   "title": "Kavach-Eval on PyPI: red-team AI assistants in Hindi, Hinglish, Odia and Tamil",
-   "kind": "own",
-   "date": ""
-  },
-  {
-   "source": "OpenAI",
-   "title": "An update on OpenAI’s approach to safety cases",
-   "kind": "lab",
-   "date": "2026-12-22"
-  },
-  {
-   "source": "Paper of the day",
-   "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-   "kind": "paper",
-   "date": "2026-12-23"
-  },
-  {
-   "source": "My work",
-   "title": "Reported the Indian-script digit gap to the Presidio privacy library (issue #2481)",
+   "title": "Proposed Indian-language probes for NVIDIA garak (issue #2456)",
    "kind": "own",
    "date": ""
   },
@@ -45,7 +57,7 @@
   },
   {
    "source": "My work",
-   "title": "Proposed Indian-language probes for NVIDIA garak (issue #2456)",
+   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
    "kind": "own",
    "date": ""
   },
@@ -56,18 +68,6 @@
    "date": "2026-12-22"
   },
   {
-   "source": "My work",
-   "title": "AI-Kavach-Pack on PyPI: describe an AI system once, get its governance pack",
-   "kind": "own",
-   "date": ""
-  },
-  {
-   "source": "Hugging Face",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "kind": "lab",
-   "date": "2026-12-21"
-  },
-  {
    "source": "My writing",
    "title": "One Hindi sentence broke an AI assistant's only rule",
    "kind": "own",
@@ -75,7 +75,7 @@
   },
   {
    "source": "Hugging Face",
-   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "kind": "lab",
    "date": "2026-12-21"
   }
