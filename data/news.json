@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:19:49Z",
+ "updated": "2026-12-24T18:54:08Z",
  "items": [
   {
    "source": "My work",
@@ -27,7 +27,7 @@
   },
   {
    "source": "Paper of the day",
-   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "title": "Polyphase Looped Language Models",
    "kind": "paper",
    "date": "2026-12-24"
   },
