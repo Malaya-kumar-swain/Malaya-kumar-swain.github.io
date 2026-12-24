@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:11:56Z",
+ "updated": "2026-12-24T06:19:49Z",
  "items": [
   {
    "source": "My work",
@@ -20,16 +20,16 @@
    "date": ""
   },
   {
-   "source": "Google Research",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "source": "OpenAI",
+   "title": "A Sonnet for Another Machine",
    "kind": "lab",
    "date": "2026-12-23"
   },
   {
    "source": "Paper of the day",
-   "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
    "kind": "paper",
-   "date": "2026-12-23"
+   "date": "2026-12-24"
   },
   {
    "source": "My work",
@@ -38,10 +38,10 @@
    "date": ""
   },
   {
-   "source": "OpenAI",
-   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "source": "Google Research",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
    "kind": "lab",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   {
    "source": "My work",
