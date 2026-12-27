@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:57:12Z",
+ "updated": "2026-12-27T22:25:47Z",
  "items": [
   {
    "source": "My work",
@@ -8,10 +8,10 @@
    "date": ""
   },
   {
-   "source": "OpenAI",
-   "title": "Animating worlds",
+   "source": "Google DeepMind",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
    "kind": "lab",
-   "date": "2026-12-23"
+   "date": "2026-12-27"
   },
   {
    "source": "My work",
@@ -21,7 +21,7 @@
   },
   {
    "source": "OpenAI",
-   "title": "A Sonnet for Another Machine",
+   "title": "Animating worlds",
    "kind": "lab",
    "date": "2026-12-23"
   },
@@ -38,8 +38,8 @@
    "date": ""
   },
   {
-   "source": "Google Research",
-   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "source": "OpenAI",
+   "title": "A Sonnet for Another Machine",
    "kind": "lab",
    "date": "2026-12-23"
   },
@@ -50,10 +50,10 @@
    "date": ""
   },
   {
-   "source": "Google DeepMind",
-   "title": "Bringing real-time security oversight to AI agents",
+   "source": "Google Research",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
    "kind": "lab",
-   "date": "2026-12-22"
+   "date": "2026-12-23"
   },
   {
    "source": "My work",
@@ -62,8 +62,8 @@
    "date": ""
   },
   {
-   "source": "Google Research",
-   "title": "Embedding-free topic discovery in Google Shopping",
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
    "kind": "lab",
    "date": "2026-12-22"
   },
@@ -74,10 +74,10 @@
    "date": ""
   },
   {
-   "source": "Hugging Face",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "source": "Google Research",
+   "title": "Embedding-free topic discovery in Google Shopping",
    "kind": "lab",
-   "date": "2026-12-21"
+   "date": "2026-12-22"
   }
  ]
 }
