@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:53:41Z",
+ "updated": "2026-12-28T22:38:39Z",
  "items": [
   {
    "source": "My work",
@@ -27,7 +27,7 @@
   },
   {
    "source": "Paper of the day",
-   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
    "kind": "paper",
    "date": "2026-12-28"
   },
