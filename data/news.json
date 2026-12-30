@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:45:34Z",
+ "updated": "2026-12-30T19:41:47Z",
  "items": [
   {
    "source": "My work",
@@ -27,7 +27,7 @@
   },
   {
    "source": "Paper of the day",
-   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
    "kind": "paper",
    "date": "2026-12-30"
   },
