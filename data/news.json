@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:43:46Z",
+ "updated": "2026-12-31T19:57:30Z",
  "items": [
   {
    "source": "My work",
@@ -27,7 +27,7 @@
   },
   {
    "source": "Paper of the day",
-   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
    "kind": "paper",
    "date": "2026-12-31"
   },
