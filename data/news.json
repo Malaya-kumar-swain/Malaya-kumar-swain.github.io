@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:41:47Z",
+ "updated": "2026-12-31T06:43:46Z",
  "items": [
   {
    "source": "My work",
@@ -27,9 +27,9 @@
   },
   {
    "source": "Paper of the day",
-   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
    "kind": "paper",
-   "date": "2026-12-30"
+   "date": "2026-12-31"
   },
   {
    "source": "My work",
