@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:15Z",
+ "updated": "2027-01-01T19:58:49Z",
  "items": [
   {
    "source": "My work",
@@ -27,7 +27,7 @@
   },
   {
    "source": "Paper of the day",
-   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
    "kind": "paper",
    "date": "2027-01-01"
   },
